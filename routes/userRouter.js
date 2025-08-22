@@ -285,7 +285,7 @@ router.post('/reset',
         return true;
     })
     , async (req, res, next) => {
-        let email = req.body.email;
+        let email = req.body.username;
         // Finds the validation errors in this request and wraps them in an object with handy functions
         const errors = validationResult(req);
         if (!errors.isEmpty()) {
