@@ -278,10 +278,11 @@ router.get('/reset', (req, res, next) => {
 router.post('/reset',
     body('username').isEmail().withMessage('Username must be an email address.'),
     body('password').notEmpty().withMessage('Password must be not empty!'),
-    body('confirmpassword').custom(confirmPassword => {
-        if (confirmPassword != req.body.password) {
+    body('confirmPassword').custom((value, { req }) => {
+        if (value != req.body.password) {
             throw Error('Confirm password does not match.')
         }
+        return true;
     })
     , async (req, res, next) => {
         let email = req.body.email;
