@@ -1,0 +1,21 @@
+--- Start: Clip Thứ 2 ----------
+
+1. Categories( id, name, summary, imagepath)
+
+2. Brands (id, name, summary, imagepath)
+
+3. Colors (id, name, code, imagepath)
+
+4. Products (id, name, price, imagepath, thumbnailPath, categoryId, availability, summary, descripton)
+
+5. Specifications (id, name, summary)
+
+6. ProductSpecifications (id, productId, specificationId, description)
+
+7. Users (id, username, password, email, phone, fullname, avatarPath, isAdmin)
+
+8. Comments (id, message, userId, productId, parentCommentId, createdAt)
+
+9. Reviews (id, message, rating, userId, productId, createdAt)
+
+--- End: Clip thứ 2 -------------
